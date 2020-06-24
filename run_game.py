@@ -24,7 +24,7 @@ def run_game():
     aliens = Group()
 
     # create alien fleet
-    create_fleet(ai_settings, screen,ship, aliens)
+    create_fleet(ai_settings, screen, ship, aliens)
 
     # Start main game loop
     while True:
